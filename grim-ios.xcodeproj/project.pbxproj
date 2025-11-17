@@ -1,0 +1,1321 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4201D7122308E8F000BD5649 /* ActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4201D7112308E8F000BD5649 /* ActionButton.swift */; };
+		4201D7142308E92100BD5649 /* ActionButtonViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4201D7132308E92100BD5649 /* ActionButtonViewModel.swift */; };
+		4201D7162309F59E00BD5649 /* HighlightButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4201D7152309F59E00BD5649 /* HighlightButton.swift */; };
+		420CFE6A2319711500EED36B /* MixerCellViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 420CFE692319711500EED36B /* MixerCellViewModelTests.swift */; };
+		420FE97123158072002167E7 /* ReaperRegionLoopResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 420FE97023158072002167E7 /* ReaperRegionLoopResource.swift */; };
+		420FE9732315BC68002167E7 /* NSObject+Main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 420FE9722315BC68002167E7 /* NSObject+Main.swift */; };
+		4218965922F344D700CBDAED /* ReaperService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4218965822F344D700CBDAED /* ReaperService.swift */; };
+		4218965B22F351FE00CBDAED /* ReaperUpdateResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4218965A22F351FE00CBDAED /* ReaperUpdateResource.swift */; };
+		4218965D22F3525F00CBDAED /* ReaperUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4218965C22F3525F00CBDAED /* ReaperUpdate.swift */; };
+		422CF2522301C77400D7DA9D /* Action+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422CF2502301C77400D7DA9D /* Action+CoreDataClass.swift */; };
+		422CF2532301C77400D7DA9D /* Action+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422CF2512301C77400D7DA9D /* Action+CoreDataProperties.swift */; };
+		422D6F8123049D3800602FBE /* 1_vox.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 422D6F7C23049D3700602FBE /* 1_vox.mp3 */; };
+		422D6F8223049D3800602FBE /* 4_drums.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 422D6F7D23049D3800602FBE /* 4_drums.mp3 */; };
+		422D6F8323049D3800602FBE /* 3_bass.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 422D6F7E23049D3800602FBE /* 3_bass.mp3 */; };
+		422D6F8423049D3800602FBE /* 2_guitars.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 422D6F7F23049D3800602FBE /* 2_guitars.mp3 */; };
+		422D6F8523049D3800602FBE /* 0_intro.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 422D6F8023049D3800602FBE /* 0_intro.mp3 */; };
+		422D6F8923049D8800602FBE /* DemoAudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422D6F8823049D8800602FBE /* DemoAudioPlayer.swift */; };
+		422D6F8B2305066F00602FBE /* DemoAudioTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422D6F8A2305066F00602FBE /* DemoAudioTrack.swift */; };
+		422EFED422EF731B00342885 /* TabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422EFED322EF731B00342885 /* TabBarViewController.swift */; };
+		42311AA823181D690029D467 /* ReaperPlaystate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F3A22F0EAF4000D5D47 /* ReaperPlaystate.swift */; };
+		42311AA923181D700029D467 /* ReaperBeatPos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F3E22F0EB14000D5D47 /* ReaperBeatPos.swift */; };
+		42311AAA23181D700029D467 /* ReaperCommandState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F27B5B22FCC2190014A729 /* ReaperCommandState.swift */; };
+		42311AAB23181D700029D467 /* ReaperMarker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8026122F51A7E00C5389A /* ReaperMarker.swift */; };
+		42311AAC23181D700029D467 /* ReaperMarkerList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8026322F51A8C00C5389A /* ReaperMarkerList.swift */; };
+		42311AAD23181D700029D467 /* ReaperMarkersRegions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5322F5FD6F00A072FA /* ReaperMarkersRegions.swift */; };
+		42311AAE23181D700029D467 /* ReaperNumberOfTracks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B9ACF222FCD72800088B3A /* ReaperNumberOfTracks.swift */; };
+		42311AAF23181D700029D467 /* ReaperRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF4D22F5F5CD00A072FA /* ReaperRegion.swift */; };
+		42311AB023181D700029D467 /* ReaperRegionList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF4F22F5F75100A072FA /* ReaperRegionList.swift */; };
+		42311AB123181D700029D467 /* ReaperTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5722F6116E00A072FA /* ReaperTrack.swift */; };
+		42311AB223181D700029D467 /* ReaperTrackFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429DC2E222F7680E00E629F3 /* ReaperTrackFlags.swift */; };
+		42311AB323181D700029D467 /* ReaperTrackList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5922F6183A00A072FA /* ReaperTrackList.swift */; };
+		42311AB423181D700029D467 /* ReaperTrackPanMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42961B4022FB41E4002E2510 /* ReaperTrackPanMode.swift */; };
+		42311AB523181D700029D467 /* ReaperUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4218965C22F3525F00CBDAED /* ReaperUpdate.swift */; };
+		42311AB623181D770029D467 /* GrimAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F27B5922FCB67F0014A729 /* GrimAction.swift */; };
+		42311AB723181D770029D467 /* GrimActionList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B9ACF422FCE1AA00088B3A /* GrimActionList.swift */; };
+		42311AB823181D770029D467 /* ReaperModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D06D6222FA128C0092C269 /* ReaperModel.swift */; };
+		42311AB923181D9A0029D467 /* Action+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422CF2502301C77400D7DA9D /* Action+CoreDataClass.swift */; };
+		42311ABA23181D9A0029D467 /* Action+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422CF2512301C77400D7DA9D /* Action+CoreDataProperties.swift */; };
+		4233291D22E8EC7C0063F887 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4233291C22E8EC7C0063F887 /* AppDelegate.swift */; };
+		4233291F22E8EC7C0063F887 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4233291E22E8EC7C0063F887 /* SceneDelegate.swift */; };
+		4233292622E8EC7C0063F887 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4233292422E8EC7C0063F887 /* Main.storyboard */; };
+		4233292822E8EC7E0063F887 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4233292722E8EC7E0063F887 /* Assets.xcassets */; };
+		4233292B22E8EC7E0063F887 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4233292922E8EC7E0063F887 /* LaunchScreen.storyboard */; };
+		4233294F22E8F1B00063F887 /* TransportViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4233294E22E8F1B00063F887 /* TransportViewController.swift */; };
+		4233295122E8F1EE0063F887 /* MixerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4233295022E8F1EE0063F887 /* MixerViewController.swift */; };
+		4233295322E8F1F70063F887 /* MarkersRegionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4233295222E8F1F70063F887 /* MarkersRegionsViewController.swift */; };
+		4233295522E8F2000063F887 /* ActionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4233295422E8F2000063F887 /* ActionsViewController.swift */; };
+		423E23EF22FA7717002D4DC8 /* ReaperClearPeaksResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 423E23EE22FA7717002D4DC8 /* ReaperClearPeaksResource.swift */; };
+		4241E53322F65D9600D8E016 /* ReaperToggleTrackSoloResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53222F65D9600D8E016 /* ReaperToggleTrackSoloResource.swift */; };
+		4241E53522F65F1300D8E016 /* ReaperToggleTrackRecordArmResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53422F65F1300D8E016 /* ReaperToggleTrackRecordArmResource.swift */; };
+		4241E53722F65F6200D8E016 /* ReaperToggleTrackRecordMonitorResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53622F65F6200D8E016 /* ReaperToggleTrackRecordMonitorResource.swift */; };
+		4241E53922F65F9E00D8E016 /* ReaperToggleTrackFXResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53822F65F9E00D8E016 /* ReaperToggleTrackFXResource.swift */; };
+		4241E53B22F6620700D8E016 /* ReaperSetTrackVolumeResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53A22F6620700D8E016 /* ReaperSetTrackVolumeResource.swift */; };
+		4241E53D22F6622000D8E016 /* ReaperSetTrackPanResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53C22F6622000D8E016 /* ReaperSetTrackPanResource.swift */; };
+		4241E53F22F6624100D8E016 /* ReaperSetTrackWidthResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53E22F6624100D8E016 /* ReaperSetTrackWidthResource.swift */; };
+		4241E54122F6696300D8E016 /* MixerCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E54022F6696300D8E016 /* MixerCell.swift */; };
+		4241E54322F669D200D8E016 /* MixerCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E54222F669D200D8E016 /* MixerCellViewModel.swift */; };
+		4243A0DB2300B25000F9CD1B /* CoreDataError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4243A0DA2300B25000F9CD1B /* CoreDataError.swift */; };
+		424DDB1122FC880800B200DD /* NetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424DDB1022FC880800B200DD /* NetworkController.swift */; };
+		424FD7022307206A0030F1AE /* UIViewController+Child.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424FD7012307206A0030F1AE /* UIViewController+Child.swift */; };
+		4256654123020B3600E3710A /* NetworkObserverToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4256654023020B3600E3710A /* NetworkObserverToken.swift */; };
+		425665432302499500E3710A /* ConnectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 425665422302499500E3710A /* ConnectionViewController.swift */; };
+		4256654523024A7C00E3710A /* ConnectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4256654423024A7C00E3710A /* ConnectionViewModel.swift */; };
+		42590EE42301DFD100E7EC6D /* WiFiState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42590EE32301DFD100E7EC6D /* WiFiState.swift */; };
+		42590EE62301DFF700E7EC6D /* NetworkState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42590EE52301DFF700E7EC6D /* NetworkState.swift */; };
+		4271DF4E22F5F5CD00A072FA /* ReaperRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF4D22F5F5CD00A072FA /* ReaperRegion.swift */; };
+		4271DF5022F5F75100A072FA /* ReaperRegionList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF4F22F5F75100A072FA /* ReaperRegionList.swift */; };
+		4271DF5222F5F8BD00A072FA /* ReaperRegionListResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5122F5F8BD00A072FA /* ReaperRegionListResource.swift */; };
+		4271DF5422F5FD6F00A072FA /* ReaperMarkersRegions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5322F5FD6F00A072FA /* ReaperMarkersRegions.swift */; };
+		4271DF5622F6034200A072FA /* ReaperMarkersRegionsResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5522F6034200A072FA /* ReaperMarkersRegionsResource.swift */; };
+		4271DF5822F6116E00A072FA /* ReaperTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5722F6116E00A072FA /* ReaperTrack.swift */; };
+		4271DF5A22F6183A00A072FA /* ReaperTrackList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5922F6183A00A072FA /* ReaperTrackList.swift */; };
+		4271DF5C22F61B2E00A072FA /* ReaperTrackListResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5B22F61B2E00A072FA /* ReaperTrackListResource.swift */; };
+		42783038231824C90049A8A1 /* ReaperBeatPosTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42783037231824C90049A8A1 /* ReaperBeatPosTests.swift */; };
+		4278303A2318328A0049A8A1 /* ReaperPlaystateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 427830392318328A0049A8A1 /* ReaperPlaystateTests.swift */; };
+		4278303C231838C00049A8A1 /* TransportViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4278303B231838C00049A8A1 /* TransportViewModelTests.swift */; };
+		4278303F231839480049A8A1 /* URLSession+Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AFD22F23ACB000A6209 /* URLSession+Session.swift */; };
+		42783040231839480049A8A1 /* URLSessionDataTask+DataTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AFF22F23B10000A6209 /* URLSessionDataTask+DataTask.swift */; };
+		42783041231839480049A8A1 /* NetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424DDB1022FC880800B200DD /* NetworkController.swift */; };
+		42783042231839480049A8A1 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5B0122F23C39000A6209 /* NetworkError.swift */; };
+		42783043231839480049A8A1 /* NetworkObserverToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4256654023020B3600E3710A /* NetworkObserverToken.swift */; };
+		42783044231839480049A8A1 /* NetworkResponseHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AFB22F239FA000A6209 /* NetworkResponseHandler.swift */; };
+		42783045231839480049A8A1 /* NetworkState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42590EE52301DFF700E7EC6D /* NetworkState.swift */; };
+		42783046231839480049A8A1 /* ReaperDataResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E28B22F1160000514EDD /* ReaperDataResource.swift */; };
+		42783047231839480049A8A1 /* ReaperMultiLineResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E29122F121E600514EDD /* ReaperMultiLineResource.swift */; };
+		42783048231839480049A8A1 /* ReaperResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AEB22F22503000A6209 /* ReaperResource.swift */; };
+		42783049231839480049A8A1 /* ReaperSetTrackValueResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CE022F6358500D1606E /* ReaperSetTrackValueResource.swift */; };
+		4278304A231839480049A8A1 /* ReaperSetValueResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CDC22F630C600D1606E /* ReaperSetValueResource.swift */; };
+		4278304B231839480049A8A1 /* ReaperSingleLineResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E28F22F11D1100514EDD /* ReaperSingleLineResource.swift */; };
+		4278304C231839480049A8A1 /* ReaperStringResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E28D22F1175B00514EDD /* ReaperStringResource.swift */; };
+		4278304D231839480049A8A1 /* ReaperClearPeaksResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 423E23EE22FA7717002D4DC8 /* ReaperClearPeaksResource.swift */; };
+		4278304E231839480049A8A1 /* ReaperCommandResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B9ACF022FCC77400088B3A /* ReaperCommandResource.swift */; };
+		4278304F231839480049A8A1 /* ReaperCommandStateResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D734D722FDC7DC00EFA5D4 /* ReaperCommandStateResource.swift */; };
+		42783050231839480049A8A1 /* ReaperMarkerListResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8026522F51FF200C5389A /* ReaperMarkerListResource.swift */; };
+		42783051231839480049A8A1 /* ReaperMarkersRegionsResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5522F6034200A072FA /* ReaperMarkersRegionsResource.swift */; };
+		42783052231839480049A8A1 /* ReaperPauseResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AEF22F228D1000A6209 /* ReaperPauseResource.swift */; };
+		42783053231839480049A8A1 /* ReaperPlayResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AED22F22869000A6209 /* ReaperPlayResource.swift */; };
+		42783054231839480049A8A1 /* ReaperRecordResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AF322F229A7000A6209 /* ReaperRecordResource.swift */; };
+		42783055231839480049A8A1 /* ReaperRedoResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F15F482311A0F40016080C /* ReaperRedoResource.swift */; };
+		42783056231839480049A8A1 /* ReaperRegionListResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5122F5F8BD00A072FA /* ReaperRegionListResource.swift */; };
+		42783057231839480049A8A1 /* ReaperRegionLoopResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 420FE97023158072002167E7 /* ReaperRegionLoopResource.swift */; };
+		42783058231839480049A8A1 /* ReaperSetPosValueResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CDE22F632C700D1606E /* ReaperSetPosValueResource.swift */; };
+		42783059231839480049A8A1 /* ReaperSetTrackPanResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53C22F6622000D8E016 /* ReaperSetTrackPanResource.swift */; };
+		4278305A231839480049A8A1 /* ReaperSetTrackVolumeResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53A22F6620700D8E016 /* ReaperSetTrackVolumeResource.swift */; };
+		4278305B231839480049A8A1 /* ReaperSetTrackWidthResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53E22F6624100D8E016 /* ReaperSetTrackWidthResource.swift */; };
+		4278305C231839480049A8A1 /* ReaperStopResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AE922F2245B000A6209 /* ReaperStopResource.swift */; };
+		4278305D231839480049A8A1 /* ReaperToggleRepeatResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AF122F2291B000A6209 /* ReaperToggleRepeatResource.swift */; };
+		4278305E231839480049A8A1 /* ReaperToggleTrackFXResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53822F65F9E00D8E016 /* ReaperToggleTrackFXResource.swift */; };
+		4278305F231839480049A8A1 /* ReaperToggleTrackMuteResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CE222F636B700D1606E /* ReaperToggleTrackMuteResource.swift */; };
+		42783060231839480049A8A1 /* ReaperToggleTrackRecordArmResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53422F65F1300D8E016 /* ReaperToggleTrackRecordArmResource.swift */; };
+		42783061231839480049A8A1 /* ReaperToggleTrackRecordMonitorResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53622F65F6200D8E016 /* ReaperToggleTrackRecordMonitorResource.swift */; };
+		42783062231839480049A8A1 /* ReaperToggleTrackSoloResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E53222F65D9600D8E016 /* ReaperToggleTrackSoloResource.swift */; };
+		42783063231839480049A8A1 /* ReaperTrackListResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271DF5B22F61B2E00A072FA /* ReaperTrackListResource.swift */; };
+		42783064231839480049A8A1 /* ReaperTransportResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E29522F129A100514EDD /* ReaperTransportResource.swift */; };
+		42783065231839480049A8A1 /* ReaperUndoResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F15F462311A0B70016080C /* ReaperUndoResource.swift */; };
+		42783066231839480049A8A1 /* ReaperUpdateResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4218965A22F351FE00CBDAED /* ReaperUpdateResource.swift */; };
+		42783067231839480049A8A1 /* ReaperDemoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CC331423038B2000FF1AE9 /* ReaperDemoService.swift */; };
+		42783068231839480049A8A1 /* ReaperFetchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AE722F20A6C000A6209 /* ReaperFetchService.swift */; };
+		42783069231839480049A8A1 /* ReaperSendService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AF822F238E0000A6209 /* ReaperSendService.swift */; };
+		4278306A231839480049A8A1 /* ReaperService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4218965822F344D700CBDAED /* ReaperService.swift */; };
+		4278306B231839480049A8A1 /* WiFiState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42590EE32301DFD100E7EC6D /* WiFiState.swift */; };
+		4278306C2318394F0049A8A1 /* Error+DebugDescription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E4154522F38F2F000541DF /* Error+DebugDescription.swift */; };
+		4278306D2318394F0049A8A1 /* NSObject+Main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 420FE9722315BC68002167E7 /* NSObject+Main.swift */; };
+		4278306E2318394F0049A8A1 /* NSRegularExpression+Convenience.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CC33102303555F00FF1AE9 /* NSRegularExpression+Convenience.swift */; };
+		4278306F2318394F0049A8A1 /* OSLog+Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42DF1C4022F37A0D0044F148 /* OSLog+Category.swift */; };
+		427830702318394F0049A8A1 /* UIColor+IsLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A81815230C81280024B7FD /* UIColor+IsLight.swift */; };
+		427830712318394F0049A8A1 /* UIColor+ReaperHexString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42961B4822FB5DFB002E2510 /* UIColor+ReaperHexString.swift */; };
+		427830722318394F0049A8A1 /* UIImage+FromColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F15F4C231302340016080C /* UIImage+FromColor.swift */; };
+		427830732318394F0049A8A1 /* UIViewController+Child.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424FD7012307206A0030F1AE /* UIViewController+Child.swift */; };
+		42783074231839570049A8A1 /* CoreDataController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428B7A8B22FE0A5100207009 /* CoreDataController.swift */; };
+		42783075231839570049A8A1 /* CoreDataError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4243A0DA2300B25000F9CD1B /* CoreDataError.swift */; };
+		42783077231839640049A8A1 /* DemoAudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422D6F8823049D8800602FBE /* DemoAudioPlayer.swift */; };
+		42783078231839640049A8A1 /* DemoAudioTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422D6F8A2305066F00602FBE /* DemoAudioTrack.swift */; };
+		42783079231839720049A8A1 /* ActionButtonViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4201D7132308E92100BD5649 /* ActionButtonViewModel.swift */; };
+		4278307A231839720049A8A1 /* ActionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025F22F5179500C5389A /* ActionsViewModel.swift */; };
+		4278307B231839720049A8A1 /* AddActionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B95FCC22FE5AE600706BE1 /* AddActionViewModel.swift */; };
+		4278307C231839720049A8A1 /* ConnectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4256654423024A7C00E3710A /* ConnectionViewModel.swift */; };
+		4278307D231839720049A8A1 /* Dynamic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428D829022F4B93C00EE7A4E /* Dynamic.swift */; };
+		4278307E231839720049A8A1 /* MarkersCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42BDB19B231036A700D4F5B9 /* MarkersCellViewModel.swift */; };
+		4278307F231839720049A8A1 /* MarkersRegionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025D22F5178300C5389A /* MarkersRegionsViewModel.swift */; };
+		42783080231839720049A8A1 /* MixerCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4241E54222F669D200D8E016 /* MixerCellViewModel.swift */; };
+		42783081231839720049A8A1 /* MixerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025B22F5175C00C5389A /* MixerViewModel.swift */; };
+		42783082231839720049A8A1 /* RegionsCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42961B4222FB48BF002E2510 /* RegionsCellViewModel.swift */; };
+		42783083231839720049A8A1 /* TabBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025922F50BD700C5389A /* TabBarViewModel.swift */; };
+		42783084231839720049A8A1 /* TransportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F4122F0EDAC000D5D47 /* TransportViewModel.swift */; };
+		42783086231840A10049A8A1 /* ReaperNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42783085231840A10049A8A1 /* ReaperNetwork.swift */; };
+		427830872318426B0049A8A1 /* ReaperNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42783085231840A10049A8A1 /* ReaperNetwork.swift */; };
+		427830892318446E0049A8A1 /* MockNetworkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 427830882318446E0049A8A1 /* MockNetworkController.swift */; };
+		4278308C231844B10049A8A1 /* MockSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4278308B231844B10049A8A1 /* MockSession.swift */; };
+		4278308E231844D10049A8A1 /* MockDataTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4278308D231844D10049A8A1 /* MockDataTask.swift */; };
+		42783091231854820049A8A1 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42783090231854820049A8A1 /* Session.swift */; };
+		42783093231854A10049A8A1 /* DataTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42783092231854A10049A8A1 /* DataTask.swift */; };
+		42783094231855230049A8A1 /* DataTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42783092231854A10049A8A1 /* DataTask.swift */; };
+		42783095231855280049A8A1 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42783090231854820049A8A1 /* Session.swift */; };
+		427830972318B47F0049A8A1 /* GrimCoreData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 427830962318B47F0049A8A1 /* GrimCoreData.swift */; };
+		428B7A8C22FE0A5100207009 /* CoreDataController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428B7A8B22FE0A5100207009 /* CoreDataController.swift */; };
+		428B7A8F22FE110600207009 /* Grim.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 428B7A8D22FE110600207009 /* Grim.xcdatamodeld */; };
+		428D829122F4B93C00EE7A4E /* Dynamic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428D829022F4B93C00EE7A4E /* Dynamic.swift */; };
+		428F5AE822F20A6C000A6209 /* ReaperFetchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AE722F20A6C000A6209 /* ReaperFetchService.swift */; };
+		428F5AEA22F2245B000A6209 /* ReaperStopResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AE922F2245B000A6209 /* ReaperStopResource.swift */; };
+		428F5AEC22F22503000A6209 /* ReaperResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AEB22F22503000A6209 /* ReaperResource.swift */; };
+		428F5AEE22F22869000A6209 /* ReaperPlayResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AED22F22869000A6209 /* ReaperPlayResource.swift */; };
+		428F5AF022F228D1000A6209 /* ReaperPauseResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AEF22F228D1000A6209 /* ReaperPauseResource.swift */; };
+		428F5AF222F2291B000A6209 /* ReaperToggleRepeatResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AF122F2291B000A6209 /* ReaperToggleRepeatResource.swift */; };
+		428F5AF422F229A7000A6209 /* ReaperRecordResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AF322F229A7000A6209 /* ReaperRecordResource.swift */; };
+		428F5AF922F238E0000A6209 /* ReaperSendService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AF822F238E0000A6209 /* ReaperSendService.swift */; };
+		428F5AFC22F239FA000A6209 /* NetworkResponseHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AFB22F239FA000A6209 /* NetworkResponseHandler.swift */; };
+		428F5AFE22F23ACB000A6209 /* URLSession+Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AFD22F23ACB000A6209 /* URLSession+Session.swift */; };
+		428F5B0022F23B10000A6209 /* URLSessionDataTask+DataTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5AFF22F23B10000A6209 /* URLSessionDataTask+DataTask.swift */; };
+		428F5B0222F23C39000A6209 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428F5B0122F23C39000A6209 /* NetworkError.swift */; };
+		42961B4122FB41E4002E2510 /* ReaperTrackPanMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42961B4022FB41E4002E2510 /* ReaperTrackPanMode.swift */; };
+		42961B4322FB48BF002E2510 /* RegionsCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42961B4222FB48BF002E2510 /* RegionsCellViewModel.swift */; };
+		42961B4522FB49EA002E2510 /* RegionsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42961B4422FB49EA002E2510 /* RegionsCell.swift */; };
+		42961B4922FB5DFB002E2510 /* UIColor+ReaperHexString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42961B4822FB5DFB002E2510 /* UIColor+ReaperHexString.swift */; };
+		429A7F3B22F0EAF4000D5D47 /* ReaperPlaystate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F3A22F0EAF4000D5D47 /* ReaperPlaystate.swift */; };
+		429A7F3D22F0EB03000D5D47 /* ReaperTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F3C22F0EB03000D5D47 /* ReaperTransport.swift */; };
+		429A7F3F22F0EB14000D5D47 /* ReaperBeatPos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F3E22F0EB14000D5D47 /* ReaperBeatPos.swift */; };
+		429A7F4222F0EDAC000D5D47 /* TransportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F4122F0EDAC000D5D47 /* TransportViewModel.swift */; };
+		429DC2E322F7680E00E629F3 /* ReaperTrackFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429DC2E222F7680E00E629F3 /* ReaperTrackFlags.swift */; };
+		42A81816230C81280024B7FD /* UIColor+IsLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A81815230C81280024B7FD /* UIColor+IsLight.swift */; };
+		42AE2CE42318BC040048794D /* GrimCoreData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 427830962318B47F0049A8A1 /* GrimCoreData.swift */; };
+		42AE2CE52318BC190048794D /* Defaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CC331223035DCA00FF1AE9 /* Defaults.swift */; };
+		42B95FCB22FE32F000706BE1 /* AddActionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B95FCA22FE32F000706BE1 /* AddActionViewController.swift */; };
+		42B95FCD22FE5AE600706BE1 /* AddActionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B95FCC22FE5AE600706BE1 /* AddActionViewModel.swift */; };
+		42B9ACF122FCC77400088B3A /* ReaperCommandResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B9ACF022FCC77400088B3A /* ReaperCommandResource.swift */; };
+		42B9ACF322FCD72800088B3A /* ReaperNumberOfTracks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B9ACF222FCD72800088B3A /* ReaperNumberOfTracks.swift */; };
+		42B9ACF522FCE1AA00088B3A /* GrimActionList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B9ACF422FCE1AA00088B3A /* GrimActionList.swift */; };
+		42BDB19C231036A700D4F5B9 /* MarkersCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42BDB19B231036A700D4F5B9 /* MarkersCellViewModel.swift */; };
+		42BDB19E2310379D00D4F5B9 /* MarkersCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42BDB19D2310379D00D4F5B9 /* MarkersCell.swift */; };
+		42C3E28C22F1160000514EDD /* ReaperDataResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E28B22F1160000514EDD /* ReaperDataResource.swift */; };
+		42C3E28E22F1175B00514EDD /* ReaperStringResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E28D22F1175B00514EDD /* ReaperStringResource.swift */; };
+		42C3E29022F11D1100514EDD /* ReaperSingleLineResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E28F22F11D1100514EDD /* ReaperSingleLineResource.swift */; };
+		42C3E29222F121E600514EDD /* ReaperMultiLineResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E29122F121E600514EDD /* ReaperMultiLineResource.swift */; };
+		42C3E29622F129A100514EDD /* ReaperTransportResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C3E29522F129A100514EDD /* ReaperTransportResource.swift */; };
+		42C8025A22F50BD700C5389A /* TabBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025922F50BD700C5389A /* TabBarViewModel.swift */; };
+		42C8025C22F5175C00C5389A /* MixerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025B22F5175C00C5389A /* MixerViewModel.swift */; };
+		42C8025E22F5178300C5389A /* MarkersRegionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025D22F5178300C5389A /* MarkersRegionsViewModel.swift */; };
+		42C8026022F5179500C5389A /* ActionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8025F22F5179500C5389A /* ActionsViewModel.swift */; };
+		42C8026222F51A7E00C5389A /* ReaperMarker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8026122F51A7E00C5389A /* ReaperMarker.swift */; };
+		42C8026422F51A8C00C5389A /* ReaperMarkerList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8026322F51A8C00C5389A /* ReaperMarkerList.swift */; };
+		42C8026622F51FF200C5389A /* ReaperMarkerListResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8026522F51FF200C5389A /* ReaperMarkerListResource.swift */; };
+		42CB2AA32314A28B0097BDDE /* ThumbTextSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CB2AA22314A28B0097BDDE /* ThumbTextSlider.swift */; };
+		42CC33112303555F00FF1AE9 /* NSRegularExpression+Convenience.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CC33102303555F00FF1AE9 /* NSRegularExpression+Convenience.swift */; };
+		42CC331323035DCA00FF1AE9 /* Defaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CC331223035DCA00FF1AE9 /* Defaults.swift */; };
+		42CC331523038B2000FF1AE9 /* ReaperDemoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CC331423038B2000FF1AE9 /* ReaperDemoService.swift */; };
+		42D06D6322FA128C0092C269 /* ReaperModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D06D6222FA128C0092C269 /* ReaperModel.swift */; };
+		42D734D822FDC7DC00EFA5D4 /* ReaperCommandStateResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D734D722FDC7DC00EFA5D4 /* ReaperCommandStateResource.swift */; };
+		42D734DA22FDE6AF00EFA5D4 /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D734D922FDE6AF00EFA5D4 /* BaseViewController.swift */; };
+		42DDC67323181B9A001872FF /* ReaperTransportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42DDC67223181B9A001872FF /* ReaperTransportTests.swift */; };
+		42DDC67423181BE8001872FF /* ReaperTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429A7F3C22F0EB03000D5D47 /* ReaperTransport.swift */; };
+		42DF1C4122F37A0D0044F148 /* OSLog+Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42DF1C4022F37A0D0044F148 /* OSLog+Category.swift */; };
+		42E4154622F38F2F000541DF /* Error+DebugDescription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E4154522F38F2F000541DF /* Error+DebugDescription.swift */; };
+		42F15F472311A0B70016080C /* ReaperUndoResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F15F462311A0B70016080C /* ReaperUndoResource.swift */; };
+		42F15F492311A0F40016080C /* ReaperRedoResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F15F482311A0F40016080C /* ReaperRedoResource.swift */; };
+		42F15F4D231302340016080C /* UIImage+FromColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F15F4C231302340016080C /* UIImage+FromColor.swift */; };
+		42F27B5A22FCB67F0014A729 /* GrimAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F27B5922FCB67F0014A729 /* GrimAction.swift */; };
+		42F27B5C22FCC2190014A729 /* ReaperCommandState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F27B5B22FCC2190014A729 /* ReaperCommandState.swift */; };
+		42F53CDD22F630C600D1606E /* ReaperSetValueResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CDC22F630C600D1606E /* ReaperSetValueResource.swift */; };
+		42F53CDF22F632C700D1606E /* ReaperSetPosValueResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CDE22F632C700D1606E /* ReaperSetPosValueResource.swift */; };
+		42F53CE122F6358500D1606E /* ReaperSetTrackValueResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CE022F6358500D1606E /* ReaperSetTrackValueResource.swift */; };
+		42F53CE322F636B700D1606E /* ReaperToggleTrackMuteResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F53CE222F636B700D1606E /* ReaperToggleTrackMuteResource.swift */; };
+		42F85DC1230CCA02003452B0 /* MeterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F85DC0230CCA02003452B0 /* MeterView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4233293222E8EC7E0063F887 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4233291122E8EC7C0063F887 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4233291822E8EC7C0063F887;
+			remoteInfo = "grim-ios-proto";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4201D7112308E8F000BD5649 /* ActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButton.swift; sourceTree = "<group>"; };
+		4201D7132308E92100BD5649 /* ActionButtonViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButtonViewModel.swift; sourceTree = "<group>"; };
+		4201D7152309F59E00BD5649 /* HighlightButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighlightButton.swift; sourceTree = "<group>"; };
+		420CFE692319711500EED36B /* MixerCellViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixerCellViewModelTests.swift; sourceTree = "<group>"; };
+		420FE97023158072002167E7 /* ReaperRegionLoopResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperRegionLoopResource.swift; sourceTree = "<group>"; };
+		420FE9722315BC68002167E7 /* NSObject+Main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NSObject+Main.swift"; sourceTree = "<group>"; };
+		4218965822F344D700CBDAED /* ReaperService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperService.swift; sourceTree = "<group>"; };
+		4218965A22F351FE00CBDAED /* ReaperUpdateResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperUpdateResource.swift; sourceTree = "<group>"; };
+		4218965C22F3525F00CBDAED /* ReaperUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperUpdate.swift; sourceTree = "<group>"; };
+		422CF2502301C77400D7DA9D /* Action+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Action+CoreDataClass.swift"; sourceTree = "<group>"; };
+		422CF2512301C77400D7DA9D /* Action+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Action+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		422D6F7C23049D3700602FBE /* 1_vox.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = 1_vox.mp3; sourceTree = "<group>"; };
+		422D6F7D23049D3800602FBE /* 4_drums.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = 4_drums.mp3; sourceTree = "<group>"; };
+		422D6F7E23049D3800602FBE /* 3_bass.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = 3_bass.mp3; sourceTree = "<group>"; };
+		422D6F7F23049D3800602FBE /* 2_guitars.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = 2_guitars.mp3; sourceTree = "<group>"; };
+		422D6F8023049D3800602FBE /* 0_intro.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = 0_intro.mp3; sourceTree = "<group>"; };
+		422D6F8823049D8800602FBE /* DemoAudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoAudioPlayer.swift; sourceTree = "<group>"; };
+		422D6F8A2305066F00602FBE /* DemoAudioTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoAudioTrack.swift; sourceTree = "<group>"; };
+		422EFED322EF731B00342885 /* TabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewController.swift; sourceTree = "<group>"; };
+		4233291922E8EC7C0063F887 /* grim-ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "grim-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4233291C22E8EC7C0063F887 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4233291E22E8EC7C0063F887 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		4233292522E8EC7C0063F887 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		4233292722E8EC7E0063F887 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4233292A22E8EC7E0063F887 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4233292C22E8EC7E0063F887 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4233293122E8EC7E0063F887 /* grim-ios-tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "grim-ios-tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4233293722E8EC7E0063F887 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4233294E22E8F1B00063F887 /* TransportViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportViewController.swift; sourceTree = "<group>"; };
+		4233295022E8F1EE0063F887 /* MixerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixerViewController.swift; sourceTree = "<group>"; };
+		4233295222E8F1F70063F887 /* MarkersRegionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkersRegionsViewController.swift; sourceTree = "<group>"; };
+		4233295422E8F2000063F887 /* ActionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionsViewController.swift; sourceTree = "<group>"; };
+		423E23EE22FA7717002D4DC8 /* ReaperClearPeaksResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperClearPeaksResource.swift; sourceTree = "<group>"; };
+		4241E53222F65D9600D8E016 /* ReaperToggleTrackSoloResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperToggleTrackSoloResource.swift; sourceTree = "<group>"; };
+		4241E53422F65F1300D8E016 /* ReaperToggleTrackRecordArmResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperToggleTrackRecordArmResource.swift; sourceTree = "<group>"; };
+		4241E53622F65F6200D8E016 /* ReaperToggleTrackRecordMonitorResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperToggleTrackRecordMonitorResource.swift; sourceTree = "<group>"; };
+		4241E53822F65F9E00D8E016 /* ReaperToggleTrackFXResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperToggleTrackFXResource.swift; sourceTree = "<group>"; };
+		4241E53A22F6620700D8E016 /* ReaperSetTrackVolumeResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSetTrackVolumeResource.swift; sourceTree = "<group>"; };
+		4241E53C22F6622000D8E016 /* ReaperSetTrackPanResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSetTrackPanResource.swift; sourceTree = "<group>"; };
+		4241E53E22F6624100D8E016 /* ReaperSetTrackWidthResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSetTrackWidthResource.swift; sourceTree = "<group>"; };
+		4241E54022F6696300D8E016 /* MixerCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixerCell.swift; sourceTree = "<group>"; };
+		4241E54222F669D200D8E016 /* MixerCellViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixerCellViewModel.swift; sourceTree = "<group>"; };
+		4243A0DA2300B25000F9CD1B /* CoreDataError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataError.swift; sourceTree = "<group>"; };
+		424DDB1022FC880800B200DD /* NetworkController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkController.swift; sourceTree = "<group>"; };
+		424FD7012307206A0030F1AE /* UIViewController+Child.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Child.swift"; sourceTree = "<group>"; };
+		4256654023020B3600E3710A /* NetworkObserverToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkObserverToken.swift; sourceTree = "<group>"; };
+		425665422302499500E3710A /* ConnectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionViewController.swift; sourceTree = "<group>"; };
+		4256654423024A7C00E3710A /* ConnectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionViewModel.swift; sourceTree = "<group>"; };
+		42590EE32301DFD100E7EC6D /* WiFiState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiState.swift; sourceTree = "<group>"; };
+		42590EE52301DFF700E7EC6D /* NetworkState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkState.swift; sourceTree = "<group>"; };
+		4271DF4D22F5F5CD00A072FA /* ReaperRegion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperRegion.swift; sourceTree = "<group>"; };
+		4271DF4F22F5F75100A072FA /* ReaperRegionList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperRegionList.swift; sourceTree = "<group>"; };
+		4271DF5122F5F8BD00A072FA /* ReaperRegionListResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperRegionListResource.swift; sourceTree = "<group>"; };
+		4271DF5322F5FD6F00A072FA /* ReaperMarkersRegions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperMarkersRegions.swift; sourceTree = "<group>"; };
+		4271DF5522F6034200A072FA /* ReaperMarkersRegionsResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperMarkersRegionsResource.swift; sourceTree = "<group>"; };
+		4271DF5722F6116E00A072FA /* ReaperTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTrack.swift; sourceTree = "<group>"; };
+		4271DF5922F6183A00A072FA /* ReaperTrackList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTrackList.swift; sourceTree = "<group>"; };
+		4271DF5B22F61B2E00A072FA /* ReaperTrackListResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTrackListResource.swift; sourceTree = "<group>"; };
+		42783037231824C90049A8A1 /* ReaperBeatPosTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperBeatPosTests.swift; sourceTree = "<group>"; };
+		427830392318328A0049A8A1 /* ReaperPlaystateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperPlaystateTests.swift; sourceTree = "<group>"; };
+		4278303B231838C00049A8A1 /* TransportViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportViewModelTests.swift; sourceTree = "<group>"; };
+		42783085231840A10049A8A1 /* ReaperNetwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperNetwork.swift; sourceTree = "<group>"; };
+		427830882318446E0049A8A1 /* MockNetworkController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNetworkController.swift; sourceTree = "<group>"; };
+		4278308B231844B10049A8A1 /* MockSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockSession.swift; sourceTree = "<group>"; };
+		4278308D231844D10049A8A1 /* MockDataTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataTask.swift; sourceTree = "<group>"; };
+		42783090231854820049A8A1 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		42783092231854A10049A8A1 /* DataTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataTask.swift; sourceTree = "<group>"; };
+		427830962318B47F0049A8A1 /* GrimCoreData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrimCoreData.swift; sourceTree = "<group>"; };
+		428B7A8B22FE0A5100207009 /* CoreDataController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataController.swift; sourceTree = "<group>"; };
+		428B7A8E22FE110600207009 /* Grim.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Grim.xcdatamodel; sourceTree = "<group>"; };
+		428D829022F4B93C00EE7A4E /* Dynamic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dynamic.swift; sourceTree = "<group>"; };
+		428F5AE722F20A6C000A6209 /* ReaperFetchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperFetchService.swift; sourceTree = "<group>"; };
+		428F5AE922F2245B000A6209 /* ReaperStopResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperStopResource.swift; sourceTree = "<group>"; };
+		428F5AEB22F22503000A6209 /* ReaperResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperResource.swift; sourceTree = "<group>"; };
+		428F5AED22F22869000A6209 /* ReaperPlayResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperPlayResource.swift; sourceTree = "<group>"; };
+		428F5AEF22F228D1000A6209 /* ReaperPauseResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperPauseResource.swift; sourceTree = "<group>"; };
+		428F5AF122F2291B000A6209 /* ReaperToggleRepeatResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperToggleRepeatResource.swift; sourceTree = "<group>"; };
+		428F5AF322F229A7000A6209 /* ReaperRecordResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperRecordResource.swift; sourceTree = "<group>"; };
+		428F5AF822F238E0000A6209 /* ReaperSendService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSendService.swift; sourceTree = "<group>"; };
+		428F5AFB22F239FA000A6209 /* NetworkResponseHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkResponseHandler.swift; sourceTree = "<group>"; };
+		428F5AFD22F23ACB000A6209 /* URLSession+Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URLSession+Session.swift"; sourceTree = "<group>"; };
+		428F5AFF22F23B10000A6209 /* URLSessionDataTask+DataTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URLSessionDataTask+DataTask.swift"; sourceTree = "<group>"; };
+		428F5B0122F23C39000A6209 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		42961B4022FB41E4002E2510 /* ReaperTrackPanMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTrackPanMode.swift; sourceTree = "<group>"; };
+		42961B4222FB48BF002E2510 /* RegionsCellViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionsCellViewModel.swift; sourceTree = "<group>"; };
+		42961B4422FB49EA002E2510 /* RegionsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionsCell.swift; sourceTree = "<group>"; };
+		42961B4822FB5DFB002E2510 /* UIColor+ReaperHexString.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+ReaperHexString.swift"; sourceTree = "<group>"; };
+		429A7F3A22F0EAF4000D5D47 /* ReaperPlaystate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperPlaystate.swift; sourceTree = "<group>"; };
+		429A7F3C22F0EB03000D5D47 /* ReaperTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTransport.swift; sourceTree = "<group>"; };
+		429A7F3E22F0EB14000D5D47 /* ReaperBeatPos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperBeatPos.swift; sourceTree = "<group>"; };
+		429A7F4122F0EDAC000D5D47 /* TransportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportViewModel.swift; sourceTree = "<group>"; };
+		429DC2E222F7680E00E629F3 /* ReaperTrackFlags.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTrackFlags.swift; sourceTree = "<group>"; };
+		42A81815230C81280024B7FD /* UIColor+IsLight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+IsLight.swift"; sourceTree = "<group>"; };
+		42B95FCA22FE32F000706BE1 /* AddActionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddActionViewController.swift; sourceTree = "<group>"; };
+		42B95FCC22FE5AE600706BE1 /* AddActionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddActionViewModel.swift; sourceTree = "<group>"; };
+		42B9ACF022FCC77400088B3A /* ReaperCommandResource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ReaperCommandResource.swift; sourceTree = "<group>"; };
+		42B9ACF222FCD72800088B3A /* ReaperNumberOfTracks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperNumberOfTracks.swift; sourceTree = "<group>"; };
+		42B9ACF422FCE1AA00088B3A /* GrimActionList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrimActionList.swift; sourceTree = "<group>"; };
+		42BDB19B231036A700D4F5B9 /* MarkersCellViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkersCellViewModel.swift; sourceTree = "<group>"; };
+		42BDB19D2310379D00D4F5B9 /* MarkersCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkersCell.swift; sourceTree = "<group>"; };
+		42C3E28B22F1160000514EDD /* ReaperDataResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperDataResource.swift; sourceTree = "<group>"; };
+		42C3E28D22F1175B00514EDD /* ReaperStringResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperStringResource.swift; sourceTree = "<group>"; };
+		42C3E28F22F11D1100514EDD /* ReaperSingleLineResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSingleLineResource.swift; sourceTree = "<group>"; };
+		42C3E29122F121E600514EDD /* ReaperMultiLineResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperMultiLineResource.swift; sourceTree = "<group>"; };
+		42C3E29522F129A100514EDD /* ReaperTransportResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTransportResource.swift; sourceTree = "<group>"; };
+		42C8025922F50BD700C5389A /* TabBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewModel.swift; sourceTree = "<group>"; };
+		42C8025B22F5175C00C5389A /* MixerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixerViewModel.swift; sourceTree = "<group>"; };
+		42C8025D22F5178300C5389A /* MarkersRegionsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkersRegionsViewModel.swift; sourceTree = "<group>"; };
+		42C8025F22F5179500C5389A /* ActionsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionsViewModel.swift; sourceTree = "<group>"; };
+		42C8026122F51A7E00C5389A /* ReaperMarker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperMarker.swift; sourceTree = "<group>"; };
+		42C8026322F51A8C00C5389A /* ReaperMarkerList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperMarkerList.swift; sourceTree = "<group>"; };
+		42C8026522F51FF200C5389A /* ReaperMarkerListResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperMarkerListResource.swift; sourceTree = "<group>"; };
+		42CB2AA22314A28B0097BDDE /* ThumbTextSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbTextSlider.swift; sourceTree = "<group>"; };
+		42CC33102303555F00FF1AE9 /* NSRegularExpression+Convenience.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NSRegularExpression+Convenience.swift"; sourceTree = "<group>"; };
+		42CC331223035DCA00FF1AE9 /* Defaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Defaults.swift; sourceTree = "<group>"; };
+		42CC331423038B2000FF1AE9 /* ReaperDemoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperDemoService.swift; sourceTree = "<group>"; };
+		42D06D6222FA128C0092C269 /* ReaperModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperModel.swift; sourceTree = "<group>"; };
+		42D734D722FDC7DC00EFA5D4 /* ReaperCommandStateResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperCommandStateResource.swift; sourceTree = "<group>"; };
+		42D734D922FDE6AF00EFA5D4 /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewController.swift; sourceTree = "<group>"; };
+		42DDC67223181B9A001872FF /* ReaperTransportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperTransportTests.swift; sourceTree = "<group>"; };
+		42DF1C4022F37A0D0044F148 /* OSLog+Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OSLog+Category.swift"; sourceTree = "<group>"; };
+		42E4154522F38F2F000541DF /* Error+DebugDescription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Error+DebugDescription.swift"; sourceTree = "<group>"; };
+		42F15F462311A0B70016080C /* ReaperUndoResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperUndoResource.swift; sourceTree = "<group>"; };
+		42F15F482311A0F40016080C /* ReaperRedoResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperRedoResource.swift; sourceTree = "<group>"; };
+		42F15F4C231302340016080C /* UIImage+FromColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImage+FromColor.swift"; sourceTree = "<group>"; };
+		42F27B5922FCB67F0014A729 /* GrimAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrimAction.swift; sourceTree = "<group>"; };
+		42F27B5B22FCC2190014A729 /* ReaperCommandState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperCommandState.swift; sourceTree = "<group>"; };
+		42F53CDC22F630C600D1606E /* ReaperSetValueResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSetValueResource.swift; sourceTree = "<group>"; };
+		42F53CDE22F632C700D1606E /* ReaperSetPosValueResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSetPosValueResource.swift; sourceTree = "<group>"; };
+		42F53CE022F6358500D1606E /* ReaperSetTrackValueResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperSetTrackValueResource.swift; sourceTree = "<group>"; };
+		42F53CE222F636B700D1606E /* ReaperToggleTrackMuteResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaperToggleTrackMuteResource.swift; sourceTree = "<group>"; };
+		42F85DC0230CCA02003452B0 /* MeterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeterView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4233291622E8EC7C0063F887 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4233292E22E8EC7E0063F887 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		422CF27A2300FCF60004BBC6 /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				428B7A8B22FE0A5100207009 /* CoreDataController.swift */,
+				4243A0DA2300B25000F9CD1B /* CoreDataError.swift */,
+				427830992318B5130049A8A1 /* Model */,
+				427830982318B4EE0049A8A1 /* Protocols */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		422D6F8623049D4C00602FBE /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				422D6F8823049D8800602FBE /* DemoAudioPlayer.swift */,
+				422D6F8A2305066F00602FBE /* DemoAudioTrack.swift */,
+				422D6F8723049D5E00602FBE /* Tracks */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		422D6F8723049D5E00602FBE /* Tracks */ = {
+			isa = PBXGroup;
+			children = (
+				422D6F8023049D3800602FBE /* 0_intro.mp3 */,
+				422D6F7C23049D3700602FBE /* 1_vox.mp3 */,
+				422D6F7F23049D3800602FBE /* 2_guitars.mp3 */,
+				422D6F7E23049D3800602FBE /* 3_bass.mp3 */,
+				422D6F7D23049D3800602FBE /* 4_drums.mp3 */,
+			);
+			path = Tracks;
+			sourceTree = "<group>";
+		};
+		4233291022E8EC7C0063F887 = {
+			isa = PBXGroup;
+			children = (
+				4233291B22E8EC7C0063F887 /* grim-ios */,
+				4233293422E8EC7E0063F887 /* grim-ios-tests */,
+				4233291A22E8EC7C0063F887 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4233291A22E8EC7C0063F887 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4233291922E8EC7C0063F887 /* grim-ios.app */,
+				4233293122E8EC7E0063F887 /* grim-ios-tests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4233291B22E8EC7C0063F887 /* grim-ios */ = {
+			isa = PBXGroup;
+			children = (
+				4278309A2318B7D80049A8A1 /* App */,
+				422CF27A2300FCF60004BBC6 /* CoreData */,
+				422D6F8623049D4C00602FBE /* Demo */,
+				42EB1E3E22F3B8CC002D51F4 /* Extensions */,
+				429A7F4022F0EB1A000D5D47 /* Model */,
+				429A7F3922F0E6BD000D5D47 /* Network */,
+				429A7F4422F0EE57000D5D47 /* View */,
+				429A7F4322F0EDB4000D5D47 /* View Model */,
+			);
+			path = "grim-ios";
+			sourceTree = "<group>";
+		};
+		4233293422E8EC7E0063F887 /* grim-ios-tests */ = {
+			isa = PBXGroup;
+			children = (
+				4233293722E8EC7E0063F887 /* Info.plist */,
+				4278308A231844970049A8A1 /* Mocks */,
+				4278303D231838CA0049A8A1 /* Model Tests */,
+				4278303E231838D20049A8A1 /* View Model Tests */,
+			);
+			path = "grim-ios-tests";
+			sourceTree = "<group>";
+		};
+		4278303D231838CA0049A8A1 /* Model Tests */ = {
+			isa = PBXGroup;
+			children = (
+				42783037231824C90049A8A1 /* ReaperBeatPosTests.swift */,
+				427830392318328A0049A8A1 /* ReaperPlaystateTests.swift */,
+				42DDC67223181B9A001872FF /* ReaperTransportTests.swift */,
+			);
+			path = "Model Tests";
+			sourceTree = "<group>";
+		};
+		4278303E231838D20049A8A1 /* View Model Tests */ = {
+			isa = PBXGroup;
+			children = (
+				420CFE692319711500EED36B /* MixerCellViewModelTests.swift */,
+				4278303B231838C00049A8A1 /* TransportViewModelTests.swift */,
+			);
+			path = "View Model Tests";
+			sourceTree = "<group>";
+		};
+		4278308A231844970049A8A1 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				4278308D231844D10049A8A1 /* MockDataTask.swift */,
+				427830882318446E0049A8A1 /* MockNetworkController.swift */,
+				4278308B231844B10049A8A1 /* MockSession.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		4278308F2318545A0049A8A1 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				42783092231854A10049A8A1 /* DataTask.swift */,
+				42783085231840A10049A8A1 /* ReaperNetwork.swift */,
+				42783090231854820049A8A1 /* Session.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		427830982318B4EE0049A8A1 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				427830962318B47F0049A8A1 /* GrimCoreData.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		427830992318B5130049A8A1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				422CF2502301C77400D7DA9D /* Action+CoreDataClass.swift */,
+				422CF2512301C77400D7DA9D /* Action+CoreDataProperties.swift */,
+				428B7A8D22FE110600207009 /* Grim.xcdatamodeld */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		4278309A2318B7D80049A8A1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4233291C22E8EC7C0063F887 /* AppDelegate.swift */,
+				42CC331223035DCA00FF1AE9 /* Defaults.swift */,
+				4233292C22E8EC7E0063F887 /* Info.plist */,
+				4233291E22E8EC7C0063F887 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		428F5AF522F231A4000A6209 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				428F5AF722F231EB000A6209 /* Protocols */,
+				423E23EE22FA7717002D4DC8 /* ReaperClearPeaksResource.swift */,
+				42B9ACF022FCC77400088B3A /* ReaperCommandResource.swift */,
+				42D734D722FDC7DC00EFA5D4 /* ReaperCommandStateResource.swift */,
+				42C8026522F51FF200C5389A /* ReaperMarkerListResource.swift */,
+				4271DF5522F6034200A072FA /* ReaperMarkersRegionsResource.swift */,
+				428F5AEF22F228D1000A6209 /* ReaperPauseResource.swift */,
+				428F5AED22F22869000A6209 /* ReaperPlayResource.swift */,
+				428F5AF322F229A7000A6209 /* ReaperRecordResource.swift */,
+				42F15F482311A0F40016080C /* ReaperRedoResource.swift */,
+				4271DF5122F5F8BD00A072FA /* ReaperRegionListResource.swift */,
+				420FE97023158072002167E7 /* ReaperRegionLoopResource.swift */,
+				42F53CDE22F632C700D1606E /* ReaperSetPosValueResource.swift */,
+				4241E53C22F6622000D8E016 /* ReaperSetTrackPanResource.swift */,
+				4241E53A22F6620700D8E016 /* ReaperSetTrackVolumeResource.swift */,
+				4241E53E22F6624100D8E016 /* ReaperSetTrackWidthResource.swift */,
+				428F5AE922F2245B000A6209 /* ReaperStopResource.swift */,
+				428F5AF122F2291B000A6209 /* ReaperToggleRepeatResource.swift */,
+				4241E53822F65F9E00D8E016 /* ReaperToggleTrackFXResource.swift */,
+				42F53CE222F636B700D1606E /* ReaperToggleTrackMuteResource.swift */,
+				4241E53422F65F1300D8E016 /* ReaperToggleTrackRecordArmResource.swift */,
+				4241E53622F65F6200D8E016 /* ReaperToggleTrackRecordMonitorResource.swift */,
+				4241E53222F65D9600D8E016 /* ReaperToggleTrackSoloResource.swift */,
+				4271DF5B22F61B2E00A072FA /* ReaperTrackListResource.swift */,
+				42C3E29522F129A100514EDD /* ReaperTransportResource.swift */,
+				42F15F462311A0B70016080C /* ReaperUndoResource.swift */,
+				4218965A22F351FE00CBDAED /* ReaperUpdateResource.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		428F5AF722F231EB000A6209 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				42C3E28B22F1160000514EDD /* ReaperDataResource.swift */,
+				42C3E29122F121E600514EDD /* ReaperMultiLineResource.swift */,
+				428F5AEB22F22503000A6209 /* ReaperResource.swift */,
+				42F53CE022F6358500D1606E /* ReaperSetTrackValueResource.swift */,
+				42F53CDC22F630C600D1606E /* ReaperSetValueResource.swift */,
+				42C3E28F22F11D1100514EDD /* ReaperSingleLineResource.swift */,
+				42C3E28D22F1175B00514EDD /* ReaperStringResource.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		428F5AFA22F239DA000A6209 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				42CC331423038B2000FF1AE9 /* ReaperDemoService.swift */,
+				428F5AE722F20A6C000A6209 /* ReaperFetchService.swift */,
+				428F5AF822F238E0000A6209 /* ReaperSendService.swift */,
+				4218965822F344D700CBDAED /* ReaperService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		428F5B0322F23C56000A6209 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				428F5AFD22F23ACB000A6209 /* URLSession+Session.swift */,
+				428F5AFF22F23B10000A6209 /* URLSessionDataTask+DataTask.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		429A7F3922F0E6BD000D5D47 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				428F5B0322F23C56000A6209 /* Extensions */,
+				424DDB1022FC880800B200DD /* NetworkController.swift */,
+				428F5B0122F23C39000A6209 /* NetworkError.swift */,
+				4256654023020B3600E3710A /* NetworkObserverToken.swift */,
+				428F5AFB22F239FA000A6209 /* NetworkResponseHandler.swift */,
+				42590EE52301DFF700E7EC6D /* NetworkState.swift */,
+				4278308F2318545A0049A8A1 /* Protocols */,
+				428F5AF522F231A4000A6209 /* Resources */,
+				428F5AFA22F239DA000A6209 /* Services */,
+				42590EE32301DFD100E7EC6D /* WiFiState.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		429A7F4022F0EB1A000D5D47 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				42F27B5922FCB67F0014A729 /* GrimAction.swift */,
+				42B9ACF422FCE1AA00088B3A /* GrimActionList.swift */,
+				42D06D6422FA16050092C269 /* Protocols */,
+				429A7F3E22F0EB14000D5D47 /* ReaperBeatPos.swift */,
+				42F27B5B22FCC2190014A729 /* ReaperCommandState.swift */,
+				42C8026122F51A7E00C5389A /* ReaperMarker.swift */,
+				42C8026322F51A8C00C5389A /* ReaperMarkerList.swift */,
+				4271DF5322F5FD6F00A072FA /* ReaperMarkersRegions.swift */,
+				42B9ACF222FCD72800088B3A /* ReaperNumberOfTracks.swift */,
+				429A7F3A22F0EAF4000D5D47 /* ReaperPlaystate.swift */,
+				4271DF4D22F5F5CD00A072FA /* ReaperRegion.swift */,
+				4271DF4F22F5F75100A072FA /* ReaperRegionList.swift */,
+				4271DF5722F6116E00A072FA /* ReaperTrack.swift */,
+				429DC2E222F7680E00E629F3 /* ReaperTrackFlags.swift */,
+				4271DF5922F6183A00A072FA /* ReaperTrackList.swift */,
+				42961B4022FB41E4002E2510 /* ReaperTrackPanMode.swift */,
+				429A7F3C22F0EB03000D5D47 /* ReaperTransport.swift */,
+				4218965C22F3525F00CBDAED /* ReaperUpdate.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		429A7F4322F0EDB4000D5D47 /* View Model */ = {
+			isa = PBXGroup;
+			children = (
+				4201D7132308E92100BD5649 /* ActionButtonViewModel.swift */,
+				42C8025F22F5179500C5389A /* ActionsViewModel.swift */,
+				42B95FCC22FE5AE600706BE1 /* AddActionViewModel.swift */,
+				4256654423024A7C00E3710A /* ConnectionViewModel.swift */,
+				428D829022F4B93C00EE7A4E /* Dynamic.swift */,
+				42BDB19B231036A700D4F5B9 /* MarkersCellViewModel.swift */,
+				42C8025D22F5178300C5389A /* MarkersRegionsViewModel.swift */,
+				4241E54222F669D200D8E016 /* MixerCellViewModel.swift */,
+				42C8025B22F5175C00C5389A /* MixerViewModel.swift */,
+				42961B4222FB48BF002E2510 /* RegionsCellViewModel.swift */,
+				42C8025922F50BD700C5389A /* TabBarViewModel.swift */,
+				429A7F4122F0EDAC000D5D47 /* TransportViewModel.swift */,
+			);
+			path = "View Model";
+			sourceTree = "<group>";
+		};
+		429A7F4422F0EE57000D5D47 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				4201D7112308E8F000BD5649 /* ActionButton.swift */,
+				4233295422E8F2000063F887 /* ActionsViewController.swift */,
+				42B95FCA22FE32F000706BE1 /* AddActionViewController.swift */,
+				4233292722E8EC7E0063F887 /* Assets.xcassets */,
+				42D734D922FDE6AF00EFA5D4 /* BaseViewController.swift */,
+				425665422302499500E3710A /* ConnectionViewController.swift */,
+				4201D7152309F59E00BD5649 /* HighlightButton.swift */,
+				4233292922E8EC7E0063F887 /* LaunchScreen.storyboard */,
+				4233292422E8EC7C0063F887 /* Main.storyboard */,
+				42BDB19D2310379D00D4F5B9 /* MarkersCell.swift */,
+				4233295222E8F1F70063F887 /* MarkersRegionsViewController.swift */,
+				42F85DC0230CCA02003452B0 /* MeterView.swift */,
+				4241E54022F6696300D8E016 /* MixerCell.swift */,
+				4233295022E8F1EE0063F887 /* MixerViewController.swift */,
+				42961B4422FB49EA002E2510 /* RegionsCell.swift */,
+				422EFED322EF731B00342885 /* TabBarViewController.swift */,
+				42CB2AA22314A28B0097BDDE /* ThumbTextSlider.swift */,
+				4233294E22E8F1B00063F887 /* TransportViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		42D06D6422FA16050092C269 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				42D06D6222FA128C0092C269 /* ReaperModel.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		42EB1E3E22F3B8CC002D51F4 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				42E4154522F38F2F000541DF /* Error+DebugDescription.swift */,
+				420FE9722315BC68002167E7 /* NSObject+Main.swift */,
+				42CC33102303555F00FF1AE9 /* NSRegularExpression+Convenience.swift */,
+				42DF1C4022F37A0D0044F148 /* OSLog+Category.swift */,
+				42A81815230C81280024B7FD /* UIColor+IsLight.swift */,
+				42961B4822FB5DFB002E2510 /* UIColor+ReaperHexString.swift */,
+				42F15F4C231302340016080C /* UIImage+FromColor.swift */,
+				424FD7012307206A0030F1AE /* UIViewController+Child.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4233291822E8EC7C0063F887 /* grim-ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4233294522E8EC7E0063F887 /* Build configuration list for PBXNativeTarget "grim-ios" */;
+			buildPhases = (
+				4233291522E8EC7C0063F887 /* Sources */,
+				4233291622E8EC7C0063F887 /* Frameworks */,
+				4233291722E8EC7C0063F887 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "grim-ios";
+			productName = "grim-ios-proto";
+			productReference = 4233291922E8EC7C0063F887 /* grim-ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4233293022E8EC7E0063F887 /* grim-ios-tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4233294822E8EC7E0063F887 /* Build configuration list for PBXNativeTarget "grim-ios-tests" */;
+			buildPhases = (
+				4233292D22E8EC7E0063F887 /* Sources */,
+				4233292E22E8EC7E0063F887 /* Frameworks */,
+				4233292F22E8EC7E0063F887 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4233293322E8EC7E0063F887 /* PBXTargetDependency */,
+			);
+			name = "grim-ios-tests";
+			productName = "grim-ios-protoTests";
+			productReference = 4233293122E8EC7E0063F887 /* grim-ios-tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4233291122E8EC7C0063F887 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+				ORGANIZATIONNAME = "Long Beard Software";
+				TargetAttributes = {
+					4233291822E8EC7C0063F887 = {
+						CreatedOnToolsVersion = 11.0;
+					};
+					4233293022E8EC7E0063F887 = {
+						CreatedOnToolsVersion = 11.0;
+						LastSwiftMigration = 1100;
+						TestTargetID = 4233291822E8EC7C0063F887;
+					};
+				};
+			};
+			buildConfigurationList = 4233291422E8EC7C0063F887 /* Build configuration list for PBXProject "grim-ios" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4233291022E8EC7C0063F887;
+			productRefGroup = 4233291A22E8EC7C0063F887 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4233291822E8EC7C0063F887 /* grim-ios */,
+				4233293022E8EC7E0063F887 /* grim-ios-tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4233291722E8EC7C0063F887 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				422D6F8523049D3800602FBE /* 0_intro.mp3 in Resources */,
+				422D6F8123049D3800602FBE /* 1_vox.mp3 in Resources */,
+				422D6F8423049D3800602FBE /* 2_guitars.mp3 in Resources */,
+				422D6F8323049D3800602FBE /* 3_bass.mp3 in Resources */,
+				422D6F8223049D3800602FBE /* 4_drums.mp3 in Resources */,
+				4233292822E8EC7E0063F887 /* Assets.xcassets in Resources */,
+				4233292B22E8EC7E0063F887 /* LaunchScreen.storyboard in Resources */,
+				4233292622E8EC7C0063F887 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4233292F22E8EC7E0063F887 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4233291522E8EC7C0063F887 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42961B4322FB48BF002E2510 /* RegionsCellViewModel.swift in Sources */,
+				429A7F4222F0EDAC000D5D47 /* TransportViewModel.swift in Sources */,
+				422CF2522301C77400D7DA9D /* Action+CoreDataClass.swift in Sources */,
+				428F5B0222F23C39000A6209 /* NetworkError.swift in Sources */,
+				423E23EF22FA7717002D4DC8 /* ReaperClearPeaksResource.swift in Sources */,
+				428B7A8C22FE0A5100207009 /* CoreDataController.swift in Sources */,
+				428F5AFC22F239FA000A6209 /* NetworkResponseHandler.swift in Sources */,
+				4218965B22F351FE00CBDAED /* ReaperUpdateResource.swift in Sources */,
+				424FD7022307206A0030F1AE /* UIViewController+Child.swift in Sources */,
+				428F5AF222F2291B000A6209 /* ReaperToggleRepeatResource.swift in Sources */,
+				4271DF5822F6116E00A072FA /* ReaperTrack.swift in Sources */,
+				42F15F472311A0B70016080C /* ReaperUndoResource.swift in Sources */,
+				42C8025A22F50BD700C5389A /* TabBarViewModel.swift in Sources */,
+				42F53CE122F6358500D1606E /* ReaperSetTrackValueResource.swift in Sources */,
+				42F53CDF22F632C700D1606E /* ReaperSetPosValueResource.swift in Sources */,
+				4241E53D22F6622000D8E016 /* ReaperSetTrackPanResource.swift in Sources */,
+				42C8026422F51A8C00C5389A /* ReaperMarkerList.swift in Sources */,
+				42C3E28E22F1175B00514EDD /* ReaperStringResource.swift in Sources */,
+				4241E53522F65F1300D8E016 /* ReaperToggleTrackRecordArmResource.swift in Sources */,
+				4241E53722F65F6200D8E016 /* ReaperToggleTrackRecordMonitorResource.swift in Sources */,
+				4241E53322F65D9600D8E016 /* ReaperToggleTrackSoloResource.swift in Sources */,
+				42DF1C4122F37A0D0044F148 /* OSLog+Category.swift in Sources */,
+				42C8025E22F5178300C5389A /* MarkersRegionsViewModel.swift in Sources */,
+				42C8025C22F5175C00C5389A /* MixerViewModel.swift in Sources */,
+				422D6F8923049D8800602FBE /* DemoAudioPlayer.swift in Sources */,
+				42C3E29222F121E600514EDD /* ReaperMultiLineResource.swift in Sources */,
+				42961B4522FB49EA002E2510 /* RegionsCell.swift in Sources */,
+				42590EE62301DFF700E7EC6D /* NetworkState.swift in Sources */,
+				4271DF5222F5F8BD00A072FA /* ReaperRegionListResource.swift in Sources */,
+				428B7A8F22FE110600207009 /* Grim.xcdatamodeld in Sources */,
+				4233295322E8F1F70063F887 /* MarkersRegionsViewController.swift in Sources */,
+				42B9ACF122FCC77400088B3A /* ReaperCommandResource.swift in Sources */,
+				42C3E29022F11D1100514EDD /* ReaperSingleLineResource.swift in Sources */,
+				4233295122E8F1EE0063F887 /* MixerViewController.swift in Sources */,
+				4218965922F344D700CBDAED /* ReaperService.swift in Sources */,
+				42C8026222F51A7E00C5389A /* ReaperMarker.swift in Sources */,
+				422D6F8B2305066F00602FBE /* DemoAudioTrack.swift in Sources */,
+				42B95FCB22FE32F000706BE1 /* AddActionViewController.swift in Sources */,
+				428F5AEC22F22503000A6209 /* ReaperResource.swift in Sources */,
+				4271DF4E22F5F5CD00A072FA /* ReaperRegion.swift in Sources */,
+				42783091231854820049A8A1 /* Session.swift in Sources */,
+				42A81816230C81280024B7FD /* UIColor+IsLight.swift in Sources */,
+				42590EE42301DFD100E7EC6D /* WiFiState.swift in Sources */,
+				42F27B5A22FCB67F0014A729 /* GrimAction.swift in Sources */,
+				42CC331523038B2000FF1AE9 /* ReaperDemoService.swift in Sources */,
+				42C8026022F5179500C5389A /* ActionsViewModel.swift in Sources */,
+				42B9ACF522FCE1AA00088B3A /* GrimActionList.swift in Sources */,
+				420FE97123158072002167E7 /* ReaperRegionLoopResource.swift in Sources */,
+				42E4154622F38F2F000541DF /* Error+DebugDescription.swift in Sources */,
+				4233294F22E8F1B00063F887 /* TransportViewController.swift in Sources */,
+				42CB2AA32314A28B0097BDDE /* ThumbTextSlider.swift in Sources */,
+				428F5AEE22F22869000A6209 /* ReaperPlayResource.swift in Sources */,
+				4233291D22E8EC7C0063F887 /* AppDelegate.swift in Sources */,
+				422CF2532301C77400D7DA9D /* Action+CoreDataProperties.swift in Sources */,
+				428F5AF422F229A7000A6209 /* ReaperRecordResource.swift in Sources */,
+				428F5B0022F23B10000A6209 /* URLSessionDataTask+DataTask.swift in Sources */,
+				42C3E28C22F1160000514EDD /* ReaperDataResource.swift in Sources */,
+				42F53CDD22F630C600D1606E /* ReaperSetValueResource.swift in Sources */,
+				4241E53B22F6620700D8E016 /* ReaperSetTrackVolumeResource.swift in Sources */,
+				42783086231840A10049A8A1 /* ReaperNetwork.swift in Sources */,
+				427830972318B47F0049A8A1 /* GrimCoreData.swift in Sources */,
+				422EFED422EF731B00342885 /* TabBarViewController.swift in Sources */,
+				42BDB19E2310379D00D4F5B9 /* MarkersCell.swift in Sources */,
+				425665432302499500E3710A /* ConnectionViewController.swift in Sources */,
+				42783093231854A10049A8A1 /* DataTask.swift in Sources */,
+				42D734DA22FDE6AF00EFA5D4 /* BaseViewController.swift in Sources */,
+				42F15F4D231302340016080C /* UIImage+FromColor.swift in Sources */,
+				428F5AF922F238E0000A6209 /* ReaperSendService.swift in Sources */,
+				42B95FCD22FE5AE600706BE1 /* AddActionViewModel.swift in Sources */,
+				429DC2E322F7680E00E629F3 /* ReaperTrackFlags.swift in Sources */,
+				42C8026622F51FF200C5389A /* ReaperMarkerListResource.swift in Sources */,
+				42F27B5C22FCC2190014A729 /* ReaperCommandState.swift in Sources */,
+				42BDB19C231036A700D4F5B9 /* MarkersCellViewModel.swift in Sources */,
+				4241E53F22F6624100D8E016 /* ReaperSetTrackWidthResource.swift in Sources */,
+				4271DF5A22F6183A00A072FA /* ReaperTrackList.swift in Sources */,
+				42F15F492311A0F40016080C /* ReaperRedoResource.swift in Sources */,
+				428F5AEA22F2245B000A6209 /* ReaperStopResource.swift in Sources */,
+				42B9ACF322FCD72800088B3A /* ReaperNumberOfTracks.swift in Sources */,
+				42961B4922FB5DFB002E2510 /* UIColor+ReaperHexString.swift in Sources */,
+				42CC33112303555F00FF1AE9 /* NSRegularExpression+Convenience.swift in Sources */,
+				429A7F3B22F0EAF4000D5D47 /* ReaperPlaystate.swift in Sources */,
+				42CC331323035DCA00FF1AE9 /* Defaults.swift in Sources */,
+				4241E54322F669D200D8E016 /* MixerCellViewModel.swift in Sources */,
+				429A7F3F22F0EB14000D5D47 /* ReaperBeatPos.swift in Sources */,
+				4201D7142308E92100BD5649 /* ActionButtonViewModel.swift in Sources */,
+				4233295522E8F2000063F887 /* ActionsViewController.swift in Sources */,
+				42F53CE322F636B700D1606E /* ReaperToggleTrackMuteResource.swift in Sources */,
+				4233291F22E8EC7C0063F887 /* SceneDelegate.swift in Sources */,
+				4271DF5C22F61B2E00A072FA /* ReaperTrackListResource.swift in Sources */,
+				4271DF5622F6034200A072FA /* ReaperMarkersRegionsResource.swift in Sources */,
+				428D829122F4B93C00EE7A4E /* Dynamic.swift in Sources */,
+				4241E54122F6696300D8E016 /* MixerCell.swift in Sources */,
+				424DDB1122FC880800B200DD /* NetworkController.swift in Sources */,
+				4241E53922F65F9E00D8E016 /* ReaperToggleTrackFXResource.swift in Sources */,
+				4271DF5422F5FD6F00A072FA /* ReaperMarkersRegions.swift in Sources */,
+				42F85DC1230CCA02003452B0 /* MeterView.swift in Sources */,
+				4256654123020B3600E3710A /* NetworkObserverToken.swift in Sources */,
+				42961B4122FB41E4002E2510 /* ReaperTrackPanMode.swift in Sources */,
+				4243A0DB2300B25000F9CD1B /* CoreDataError.swift in Sources */,
+				428F5AFE22F23ACB000A6209 /* URLSession+Session.swift in Sources */,
+				4271DF5022F5F75100A072FA /* ReaperRegionList.swift in Sources */,
+				4256654523024A7C00E3710A /* ConnectionViewModel.swift in Sources */,
+				428F5AF022F228D1000A6209 /* ReaperPauseResource.swift in Sources */,
+				42D734D822FDC7DC00EFA5D4 /* ReaperCommandStateResource.swift in Sources */,
+				4218965D22F3525F00CBDAED /* ReaperUpdate.swift in Sources */,
+				42D06D6322FA128C0092C269 /* ReaperModel.swift in Sources */,
+				428F5AE822F20A6C000A6209 /* ReaperFetchService.swift in Sources */,
+				429A7F3D22F0EB03000D5D47 /* ReaperTransport.swift in Sources */,
+				42C3E29622F129A100514EDD /* ReaperTransportResource.swift in Sources */,
+				4201D7162309F59E00BD5649 /* HighlightButton.swift in Sources */,
+				420FE9732315BC68002167E7 /* NSObject+Main.swift in Sources */,
+				4201D7122308E8F000BD5649 /* ActionButton.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4233292D22E8EC7E0063F887 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42783082231839720049A8A1 /* RegionsCellViewModel.swift in Sources */,
+				4278305E231839480049A8A1 /* ReaperToggleTrackFXResource.swift in Sources */,
+				42311AB123181D700029D467 /* ReaperTrack.swift in Sources */,
+				42783094231855230049A8A1 /* DataTask.swift in Sources */,
+				42783051231839480049A8A1 /* ReaperMarkersRegionsResource.swift in Sources */,
+				42783042231839480049A8A1 /* NetworkError.swift in Sources */,
+				42783050231839480049A8A1 /* ReaperMarkerListResource.swift in Sources */,
+				42783048231839480049A8A1 /* ReaperResource.swift in Sources */,
+				42783075231839570049A8A1 /* CoreDataError.swift in Sources */,
+				4278303C231838C00049A8A1 /* TransportViewModelTests.swift in Sources */,
+				42311AAE23181D700029D467 /* ReaperNumberOfTracks.swift in Sources */,
+				42783074231839570049A8A1 /* CoreDataController.swift in Sources */,
+				42311AB223181D700029D467 /* ReaperTrackFlags.swift in Sources */,
+				42311AB823181D770029D467 /* ReaperModel.swift in Sources */,
+				4278304A231839480049A8A1 /* ReaperSetValueResource.swift in Sources */,
+				42AE2CE42318BC040048794D /* GrimCoreData.swift in Sources */,
+				42783077231839640049A8A1 /* DemoAudioPlayer.swift in Sources */,
+				42783049231839480049A8A1 /* ReaperSetTrackValueResource.swift in Sources */,
+				42783061231839480049A8A1 /* ReaperToggleTrackRecordMonitorResource.swift in Sources */,
+				42783044231839480049A8A1 /* NetworkResponseHandler.swift in Sources */,
+				42783081231839720049A8A1 /* MixerViewModel.swift in Sources */,
+				42783055231839480049A8A1 /* ReaperRedoResource.swift in Sources */,
+				42783069231839480049A8A1 /* ReaperSendService.swift in Sources */,
+				4278307C231839720049A8A1 /* ConnectionViewModel.swift in Sources */,
+				42311AB623181D770029D467 /* GrimAction.swift in Sources */,
+				4278305C231839480049A8A1 /* ReaperStopResource.swift in Sources */,
+				4278307A231839720049A8A1 /* ActionsViewModel.swift in Sources */,
+				4278308C231844B10049A8A1 /* MockSession.swift in Sources */,
+				42783068231839480049A8A1 /* ReaperFetchService.swift in Sources */,
+				42311AB723181D770029D467 /* GrimActionList.swift in Sources */,
+				42783053231839480049A8A1 /* ReaperPlayResource.swift in Sources */,
+				4278306C2318394F0049A8A1 /* Error+DebugDescription.swift in Sources */,
+				420CFE6A2319711500EED36B /* MixerCellViewModelTests.swift in Sources */,
+				42783057231839480049A8A1 /* ReaperRegionLoopResource.swift in Sources */,
+				42783059231839480049A8A1 /* ReaperSetTrackPanResource.swift in Sources */,
+				4278307D231839720049A8A1 /* Dynamic.swift in Sources */,
+				42783056231839480049A8A1 /* ReaperRegionListResource.swift in Sources */,
+				42311AB423181D700029D467 /* ReaperTrackPanMode.swift in Sources */,
+				4278304C231839480049A8A1 /* ReaperStringResource.swift in Sources */,
+				42783064231839480049A8A1 /* ReaperTransportResource.swift in Sources */,
+				4278304F231839480049A8A1 /* ReaperCommandStateResource.swift in Sources */,
+				42783078231839640049A8A1 /* DemoAudioTrack.swift in Sources */,
+				42783052231839480049A8A1 /* ReaperPauseResource.swift in Sources */,
+				427830732318394F0049A8A1 /* UIViewController+Child.swift in Sources */,
+				42311AB923181D9A0029D467 /* Action+CoreDataClass.swift in Sources */,
+				42783065231839480049A8A1 /* ReaperUndoResource.swift in Sources */,
+				42783083231839720049A8A1 /* TabBarViewModel.swift in Sources */,
+				4278303A2318328A0049A8A1 /* ReaperPlaystateTests.swift in Sources */,
+				4278305A231839480049A8A1 /* ReaperSetTrackVolumeResource.swift in Sources */,
+				42783062231839480049A8A1 /* ReaperToggleTrackSoloResource.swift in Sources */,
+				4278306D2318394F0049A8A1 /* NSObject+Main.swift in Sources */,
+				42783084231839720049A8A1 /* TransportViewModel.swift in Sources */,
+				42AE2CE52318BC190048794D /* Defaults.swift in Sources */,
+				42783058231839480049A8A1 /* ReaperSetPosValueResource.swift in Sources */,
+				4278306B231839480049A8A1 /* WiFiState.swift in Sources */,
+				42783043231839480049A8A1 /* NetworkObserverToken.swift in Sources */,
+				42311AAD23181D700029D467 /* ReaperMarkersRegions.swift in Sources */,
+				42311AB323181D700029D467 /* ReaperTrackList.swift in Sources */,
+				42783040231839480049A8A1 /* URLSessionDataTask+DataTask.swift in Sources */,
+				4278304B231839480049A8A1 /* ReaperSingleLineResource.swift in Sources */,
+				4278307F231839720049A8A1 /* MarkersRegionsViewModel.swift in Sources */,
+				4278305B231839480049A8A1 /* ReaperSetTrackWidthResource.swift in Sources */,
+				42783095231855280049A8A1 /* Session.swift in Sources */,
+				42311AAF23181D700029D467 /* ReaperRegion.swift in Sources */,
+				427830722318394F0049A8A1 /* UIImage+FromColor.swift in Sources */,
+				42783080231839720049A8A1 /* MixerCellViewModel.swift in Sources */,
+				42311AAB23181D700029D467 /* ReaperMarker.swift in Sources */,
+				42783045231839480049A8A1 /* NetworkState.swift in Sources */,
+				4278308E231844D10049A8A1 /* MockDataTask.swift in Sources */,
+				42783060231839480049A8A1 /* ReaperToggleTrackRecordArmResource.swift in Sources */,
+				4278303F231839480049A8A1 /* URLSession+Session.swift in Sources */,
+				42783046231839480049A8A1 /* ReaperDataResource.swift in Sources */,
+				42783079231839720049A8A1 /* ActionButtonViewModel.swift in Sources */,
+				42DDC67423181BE8001872FF /* ReaperTransport.swift in Sources */,
+				42783047231839480049A8A1 /* ReaperMultiLineResource.swift in Sources */,
+				4278305F231839480049A8A1 /* ReaperToggleTrackMuteResource.swift in Sources */,
+				4278306F2318394F0049A8A1 /* OSLog+Category.swift in Sources */,
+				4278304E231839480049A8A1 /* ReaperCommandResource.swift in Sources */,
+				4278304D231839480049A8A1 /* ReaperClearPeaksResource.swift in Sources */,
+				42783054231839480049A8A1 /* ReaperRecordResource.swift in Sources */,
+				427830872318426B0049A8A1 /* ReaperNetwork.swift in Sources */,
+				4278305D231839480049A8A1 /* ReaperToggleRepeatResource.swift in Sources */,
+				4278306A231839480049A8A1 /* ReaperService.swift in Sources */,
+				42311AB023181D700029D467 /* ReaperRegionList.swift in Sources */,
+				427830892318446E0049A8A1 /* MockNetworkController.swift in Sources */,
+				427830702318394F0049A8A1 /* UIColor+IsLight.swift in Sources */,
+				4278306E2318394F0049A8A1 /* NSRegularExpression+Convenience.swift in Sources */,
+				427830712318394F0049A8A1 /* UIColor+ReaperHexString.swift in Sources */,
+				42783063231839480049A8A1 /* ReaperTrackListResource.swift in Sources */,
+				4278307B231839720049A8A1 /* AddActionViewModel.swift in Sources */,
+				42783067231839480049A8A1 /* ReaperDemoService.swift in Sources */,
+				42DDC67323181B9A001872FF /* ReaperTransportTests.swift in Sources */,
+				4278307E231839720049A8A1 /* MarkersCellViewModel.swift in Sources */,
+				42311AAC23181D700029D467 /* ReaperMarkerList.swift in Sources */,
+				42311AAA23181D700029D467 /* ReaperCommandState.swift in Sources */,
+				42311AA823181D690029D467 /* ReaperPlaystate.swift in Sources */,
+				42311AA923181D700029D467 /* ReaperBeatPos.swift in Sources */,
+				42783038231824C90049A8A1 /* ReaperBeatPosTests.swift in Sources */,
+				42311AB523181D700029D467 /* ReaperUpdate.swift in Sources */,
+				42311ABA23181D9A0029D467 /* Action+CoreDataProperties.swift in Sources */,
+				42783041231839480049A8A1 /* NetworkController.swift in Sources */,
+				42783066231839480049A8A1 /* ReaperUpdateResource.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4233293322E8EC7E0063F887 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4233291822E8EC7C0063F887 /* grim-ios */;
+			targetProxy = 4233293222E8EC7E0063F887 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		4233292422E8EC7C0063F887 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4233292522E8EC7C0063F887 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		4233292922E8EC7E0063F887 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4233292A22E8EC7E0063F887 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4233294322E8EC7E0063F887 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4233294422E8EC7E0063F887 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4233294622E8EC7E0063F887 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9Y2938RDD5;
+				INFOPLIST_FILE = "grim-ios/App/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lbs.grim-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4233294722E8EC7E0063F887 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9Y2938RDD5;
+				INFOPLIST_FILE = "grim-ios/App/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lbs.grim-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4233294922E8EC7E0063F887 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "grim-ios-tests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lbs.grim-ios-tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/grim-ios.app/grim-ios";
+			};
+			name = Debug;
+		};
+		4233294A22E8EC7E0063F887 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "grim-ios-tests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lbs.grim-ios-tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/grim-ios.app/grim-ios";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4233291422E8EC7C0063F887 /* Build configuration list for PBXProject "grim-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4233294322E8EC7E0063F887 /* Debug */,
+				4233294422E8EC7E0063F887 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4233294522E8EC7E0063F887 /* Build configuration list for PBXNativeTarget "grim-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4233294622E8EC7E0063F887 /* Debug */,
+				4233294722E8EC7E0063F887 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4233294822E8EC7E0063F887 /* Build configuration list for PBXNativeTarget "grim-ios-tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4233294922E8EC7E0063F887 /* Debug */,
+				4233294A22E8EC7E0063F887 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		428B7A8D22FE110600207009 /* Grim.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				428B7A8E22FE110600207009 /* Grim.xcdatamodel */,
+			);
+			currentVersion = 428B7A8E22FE110600207009 /* Grim.xcdatamodel */;
+			path = Grim.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 4233291122E8EC7C0063F887 /* Project object */;
+}

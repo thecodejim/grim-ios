@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="24411" systemVersion="24G90" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="Action" representedClassName="Action" syncable="YES">
+        <attribute name="actionDescription" attributeType="String" defaultValueString=""/>
+        <attribute name="createdInDemoMode" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="hasCommandState" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="identifier" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="name" attributeType="String"/>
+        <attribute name="reaperCommandID" attributeType="String"/>
+    </entity>
+</model>
